@@ -1,0 +1,18 @@
+import readline from "readline";
+
+export function createCli({ title, handler }) {
+  const rl = readline.createInterface({ input: process.stdin, output: process.stdout });
+  console.log(title + "\n");
+  function loop() {
+    rl.question("> ", async (q) => {
+      try {
+        const answer = await handler(q);
+        if (answer !== undefined) console.log(">>>", answer, "\n");
+      } catch (e) {
+        console.error("ERROR:", e?.message ?? e);
+      }
+      loop();
+    });
+  }
+  loop();
+}

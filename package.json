@@ -1,0 +1,18 @@
+{
+  "name": "internet-agent-live-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "s0": "node steps/00-llm-only.js",
+    "s1": "node steps/01-tool-definition.js",
+    "s2": "node steps/02-tool-exec-loop.js",
+    "s3": "node steps/03-guardrails.js",
+    "s4": "node steps/04-multi-tools.js",
+    "final": "node final/agent.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "openai": "^4.0.0"
+  }
+}

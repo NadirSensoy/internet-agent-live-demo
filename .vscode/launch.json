@@ -1,0 +1,53 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug s0 (LLM only)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/steps/00-llm-only.js",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "name": "Debug s1 (Tool defined, not executed)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/steps/01-tool-definition.js",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "name": "Debug s2 (Agent while loop)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/steps/02-tool-exec-loop.js",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "name": "Debug s3 (Guardrails)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/steps/03-guardrails.js",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "name": "Debug s4 (Multi-tools)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/steps/04-multi-tools.js",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "name": "Debug final",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/final/agent.js",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    }
+  ]
+}
