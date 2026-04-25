@@ -16,7 +16,7 @@
 4. Cikisi bu stepin hedef formatina gore ver.
 
 ## Demo Promptlari
-- "OpenAI docs'ta web_search nasil kullaniliyor ozetle."
+- "Gemini docs'ta web_search nasil kullaniliyor ozetle."
 - "Guncel bir teknoloji haberi bul ve link ver."
 
 ## Soru-Cevap Kalibi

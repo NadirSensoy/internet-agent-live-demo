@@ -6,7 +6,7 @@
  * - "previous_response_id ile state zincirini koruyoruz."
  * - "Yeni oturum icin /reset yaz."
  */
-import { client } from "./_openai.js";
+import { client } from "./_gemini.js";
 import { createCli } from "./_cli.js";
 import { ping, dnsLookup, httpGet } from "./_tools.js";
 
@@ -52,7 +52,7 @@ let sessionPreviousResponseId;
 
 async function askLLM({ input, previous_response_id }) {
   return client.responses.create({
-    model: "gpt-5",
+    model: "gemini-2.0-flash",
     previous_response_id,
     input,
     tools,

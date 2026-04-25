@@ -35,7 +35,7 @@ s7 conversation state
 “Konuşma state’i ile ilerle; ardından /reset sonrası bağlamın sıfırlandığını göster.”
 
 s8 built-in tools
-“OpenAI docs'ta web search tool nasil kullaniliyor, kaynaklariyla ozetle.”
+“Gemini docs'ta web search tool nasil kullaniliyor, kaynaklariyla ozetle.”
 “Bugunku bir teknoloji haberini built-in web_search ile bul ve linkleri ver.”
 
 s9 background mode

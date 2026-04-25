@@ -1,12 +1,12 @@
 # Sorun Giderme
 
-## OPENAI_API_KEY eksik
+## GEMINI_API_KEY eksik
 Belirti:
-- `OpenAIError: The OPENAI_API_KEY environment variable is missing or empty`
+- `Error: GEMINI_API_KEY environment variable is missing or empty`
 
 Cozum:
 1. `cp .env.example .env`
-2. `.env` icine `OPENAI_API_KEY` degerini yaz
+2. `.env` icine `GEMINI_API_KEY` degerini yaz
 3. `npm run s2` (veya ilgili step) komutunu tekrar dene
 
 ## Step basliyor ama final cevap gelmiyor

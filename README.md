@@ -4,7 +4,7 @@
 ```bash
 npm i
 cp .env.example .env
-# put your OPENAI_API_KEY into .env (or export it in your shell)
+# put your GEMINI_API_KEY into .env (or export it in your shell)
 ```
 
 ## Run steps (one by one)

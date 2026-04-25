@@ -5,7 +5,7 @@
  * - "Agent dediğimiz şey BU while."
  * - Model tool isteyecek, biz çalıştıracağız, sonucu geri vereceğiz, tekrar soracağız.
  */
-import { client } from "./_openai.js";
+import { client } from "./_gemini.js";
 import { createCli } from "./_cli.js";
 import { ping } from "./_tools.js";
 
@@ -30,7 +30,7 @@ const tools = [
 /* ---------------- LLM ---------------- */
 async function askLLM() {
   return client.responses.create({
-    model: "gpt-5",
+    model: "gemini-2.0-flash",
     input: context,
     tools,
     // küçük bir yönlendirme: modelin kanıt üretmesini kolaylaştırır

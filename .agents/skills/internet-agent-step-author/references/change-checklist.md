@@ -2,7 +2,7 @@
 
 ## Her step guncellemesinde
 - `steps/` altindaki hedef step dosyasini guncelle
-- Paylasilan yardimci importlarini kontrol et (`_openai.js`, `_cli.js`, `_tools.js`)
+- Paylasilan yardimci importlarini kontrol et (`_gemini.js`, `_cli.js`, `_tools.js`)
 - Davranis yorumlarini gercek kod mantigi ile hizali tut
 - Script'in CLI'dan hala calistigini dogrula
 

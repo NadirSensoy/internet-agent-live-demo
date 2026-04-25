@@ -3,9 +3,9 @@
  *
  * Sahne notu:
  * - "Bu step'te local tool execution yazmiyoruz."
- * - "Tool'u OpenAI hosted olarak kendi tarafinda calistiriyor."
+ * - "Tool'u Gemini hosted olarak kendi tarafinda calistiriyor."
  */
-import { client } from "./_openai.js";
+import { client } from "./_gemini.js";
 import { createCli } from "./_cli.js";
 
 const tools = [
@@ -52,7 +52,7 @@ function collectSources(response) {
 
 async function askLLM(userText) {
   return client.responses.create({
-    model: "gpt-5",
+    model: "gemini-2.0-flash",
     input: userText,
     tools,
     tool_choice: "auto",

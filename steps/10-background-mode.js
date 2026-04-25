@@ -5,7 +5,7 @@
  * - Uzun surecek cevaplari background modda calistir.
  * - Job id ile durum sorgula, bekle veya iptal et.
  */
-import { client } from "./_openai.js";
+import { client } from "./_gemini.js";
 import { createCli } from "./_cli.js";
 
 const tools = [
@@ -90,7 +90,7 @@ function parseCmdArg(text) {
 
 async function startBackgroundJob(prompt) {
   const created = await client.responses.create({
-    model: "gpt-5",
+    model: "gemini-2.0-flash",
     input: prompt,
     tools,
     tool_choice: "auto",

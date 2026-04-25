@@ -5,7 +5,7 @@
  * - Sabit bir test seti calistir, davranisi olc, PASS/FAIL raporu uret.
  * - Her degisiklikten sonra ayni seti kosarak regresyon yakala.
  */
-import { client } from "./_openai.js";
+import { client } from "./_gemini.js";
 import { createCli } from "./_cli.js";
 import { ping, dnsLookup, httpGet } from "./_tools.js";
 
@@ -86,7 +86,7 @@ function safeJsonParse(s) {
 
 async function askLLM({ input, previous_response_id }) {
   return client.responses.create({
-    model: "gpt-5",
+    model: "gemini-2.0-flash",
     previous_response_id,
     input,
     tools,

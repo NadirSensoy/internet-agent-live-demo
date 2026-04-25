@@ -7,7 +7,7 @@
  * - Guvenli alternatifler oner.
  */
 import net from "node:net";
-import { client } from "./_openai.js";
+import { client } from "./_gemini.js";
 import { createCli } from "./_cli.js";
 import { ping, dnsLookup, httpGet } from "./_tools.js";
 
@@ -45,7 +45,7 @@ const tools = [
 ];
 
 const ALLOWED_TOOLS = new Set(["dns_lookup", "ping", "http_get"]);
-const ALLOWED_HTTP_HOSTS = new Set(["example.com", "github.com", "openai.com", "platform.openai.com"]);
+const ALLOWED_HTTP_HOSTS = new Set(["example.com", "github.com", "ai.google.dev", "generativelanguage.googleapis.com"]);
 const MAX_ITERS = 8;
 const MAX_TOOL_OUTPUT_CHARS = 1500;
 
@@ -137,7 +137,7 @@ function toolPolicyCheck(name, args) {
 
 async function askLLM({ input, previous_response_id }) {
   return client.responses.create({
-    model: "gpt-5",
+    model: "gemini-2.0-flash",
     previous_response_id,
     input,
     tools,

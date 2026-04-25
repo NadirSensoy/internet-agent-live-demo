@@ -1,7 +1,7 @@
 # Step Haritasi
 
 ## Temel yardimci dosyalar
-- `steps/_openai.js`: `OPENAI_API_KEY` ile OpenAI istemcisi olusturur
+- `steps/_gemini.js`: `GEMINI_API_KEY` ile Gemini istemcisi olusturur
 - `steps/_cli.js`: terminal dongusu ve prompt akisini yonetir
 - `steps/_tools.js`: `ping`, `dnsLookup`, `httpGet`
 - `steps/_security_step.js`: `sec` serisi icin ortak CLI sozlesmesi ve cikti formati

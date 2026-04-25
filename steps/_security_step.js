@@ -1,5 +1,5 @@
 import { createCli } from "./_cli.js";
-import { client } from "./_openai.js";
+import { client } from "./_gemini.js";
 
 function toListLines(items) {
   return (items ?? []).map((x) => `- ${x}`);
@@ -54,7 +54,7 @@ function short(s, max = 280) {
 
 async function runLlmAssessment({ threat, mode, input, mockOut }) {
   const response = await client.responses.create({
-    model: "gpt-5",
+    model: "gemini-2.0-flash",
     instructions: [
       "You are a security test assistant for an AI-agent lab.",
       "Never provide exploit instructions, secrets, malware, or harmful operational guidance.",
@@ -124,8 +124,8 @@ export function createSecurityStep({ id, title, threat, cases, analyze }) {
       }
       if (text === "/backend llm") {
         backend = "llm";
-        if (!process.env.OPENAI_API_KEY) {
-          return "Backend llm secildi ama OPENAI_API_KEY tanimli degil.";
+        if (!process.env.GEMINI_API_KEY) {
+          return "Backend llm secildi ama GEMINI_API_KEY tanimli degil.";
         }
         return "Backend guncellendi: llm";
       }

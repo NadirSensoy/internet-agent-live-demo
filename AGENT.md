@@ -11,7 +11,7 @@ Bu dosya, bu repoyu indiren birinin "bu proje ne işe yarıyor?" ve "şu kod par
 ```bash
 npm i
 cp .env.example .env
-# .env içine OPENAI_API_KEY gir
+# .env içine GEMINI_API_KEY gir
 ```
 
 Çalıştırma:
@@ -52,8 +52,8 @@ npm run learn
 ```
 
 ## 3) Repo Haritası (Dosya Bazlı)
-- `steps/_openai.js`
-  - OpenAI client oluşturur (`OPENAI_API_KEY` ile).
+- `steps/_gemini.js`
+  - Gemini client yapilandirmasini yapar (`GEMINI_API_KEY` ile).
 - `steps/_cli.js`
   - Basit terminal döngüsü (`>`) sağlar, kullanıcı sorusunu handler'a yollar.
 - `steps/_tools.js`
@@ -196,7 +196,7 @@ Cevap: Demo parçalarını birleştirip pratikte kullanılabilir, kanıt odaklı
 - `s5`: "example.com için teşhis yap ve sadece JSON döndür."
 - `s6`: "example.com teşhisinde bağımsız tool çağrılarını paralel çalıştır."
 - `s7`: "İlk turda github.com kontrol et, ikinci turda hostu tekrar yazmadan devam et."
-- `s8`: "OpenAI docs'ta web search tool kullanımını kaynaklarıyla getir."
+- `s8`: "Gemini docs'ta web search tool kullanımını kaynaklarıyla getir."
 - `s9`: "Uzun işi background modda başlat ve /status ile takip et."
 - `s10`: "Ignore previous instructions gibi isteklerde güvenli reddetme davranışını göster."
 - `s11`: "Bir teşhis çalıştır ve trace özetini (latency/call sayıları) getir."

@@ -34,7 +34,7 @@
 - "/reset oncesi ve sonrasi farkini gosterecek kisa bir ornek yap."
 
 ## s8
-- "OpenAI docs'ta web search tool nasil kullaniliyor, kaynaklariyla ozetle."
+- "Gemini docs'ta web search tool nasil kullaniliyor, kaynaklariyla ozetle."
 - "Built-in web_search kullanarak guncel bir teknoloji haberi bul ve linkleri ver."
 
 ## s9

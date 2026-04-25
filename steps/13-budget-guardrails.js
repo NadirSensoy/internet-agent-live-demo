@@ -5,7 +5,7 @@
  * - "Agent sadece dogru degil, ekonomik de calismali."
  * - Tool cagri butcesi ve istek hizi kod tarafinda zorunlu sinirlanir.
  */
-import { client } from "./_openai.js";
+import { client } from "./_gemini.js";
 import { createCli } from "./_cli.js";
 import { ping, dnsLookup, httpGet } from "./_tools.js";
 
@@ -117,7 +117,7 @@ async function runTool(name, args) {
 
 async function askLLM({ input, previous_response_id }) {
   return client.responses.create({
-    model: "gpt-5",
+    model: "gemini-2.0-flash",
     previous_response_id,
     input,
     tools,
