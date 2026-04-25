@@ -1,3 +1,4 @@
+
 /**
  * STEP 0 — LLM var ama "dış dünya" yok.
  *

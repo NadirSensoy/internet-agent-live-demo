@@ -40,7 +40,7 @@ async function askLLM() {
 
 /* ---------------- AGENT LOOP ---------------- */
 async function processUser(userText) {
-  context.push({ role: "user", content: userText });
+  context.push({ role: "user", content: userText }); // bugun hava nasıl benım 
   let response = await askLLM();
 
   while (true) {
